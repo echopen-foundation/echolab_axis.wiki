@@ -9,3 +9,10 @@
 # echʘlab Axis
 
 * [Home](Home)
+
+### Links
+* [Project source files](https://github.com/echopen-foundation/echolab_axis)
+* [Other echʘlab projects](https://github.com/echopen-foundation/echolab_home)
+* [echʘpen Foundation web site](http://www.echopen.org/)
+
+---
