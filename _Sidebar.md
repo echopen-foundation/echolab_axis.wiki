@@ -1,6 +1,6 @@
 ---
 
-[![](/echopen-foundation/echolab_axis/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
+[![echOpen Foundation](/echopen-foundation/echolab_axis/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
 
 ---
 
