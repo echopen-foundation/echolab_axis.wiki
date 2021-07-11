@@ -52,11 +52,11 @@ Quantities will be adjusted according to the desired dimensions.
 |      |     |
 | ---: | --- |
 | ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_111332.jpg) | Insert the bearings into the brackets. |
-| Detail of the motor assembly. | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210330_141629.jpg) |
-| ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161853.jpg) | . |
-| . | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161847.jpg) |
-| ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161826.jpg) | . |
-| . | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161929.jpg) |
+| Detail of the motor assembly. | ![Motor assembly](/echopen-foundation/echolab_axis/blob/main/docs/img/20210330_141629.jpg) |
+| ![Carriage](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161853.jpg) | Carriage detail. |
+| As long as the bracket is clamped to the tube, the two nuts and the tightening of the threaded rod are not mandatory. | ![Rear bracket](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161847.jpg) |
+| ![Axis on tank](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161826.jpg) | View in situation on a small tank sufficient to make simple experiments. |
+| Detail of a foot. | ![Foot](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161929.jpg) |
 
 ## Use
 
