@@ -10,7 +10,7 @@ We will try to have the lowest possible costs and to use components easily acces
 Nevertheless, the accuracy of the axis should remain sufficient to obtain good quality measurements.
 
 ## Design
-We used Freecad software to design the components. Only 4 distinct components are needed:
+We used [Freecad](https://www.freecadweb.org/) software to design the components. Only 4 distinct components are needed:
 
 |       |       |       |       |
 | :---: | :---: | :---: | :---: |
@@ -30,6 +30,7 @@ Some points to note:
 Toutes les pièces sont faciles à se procurer:
 * 6mm threaded rod
 * 5 nuts of 6mm
+* 2 ball bearings of 6-13mm with shoulder.
 * 6-4mm aluminum tube
 * 8 screws of 3x10mm and 8 nuts of 3mm
 * 2 screws 3x25mm and 6 nuts 3mm
@@ -38,8 +39,20 @@ Toutes les pièces sont faciles à se procurer:
 Quantities will be adjusted according to the desired dimensions.
 
 ## Make
+|      |     |
+| ---: | --- |
+| ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/all_plate.png) | The Chitubox production files are provided in the folder (https://github.com/echopen-foundation/echolab_axis/tree/main/mechanics/build) but depending on your experience it may be necessary to configure them yourself. |
+| After a couple of hours. | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210104_174108.jpg) |
+| ![Parts](/echopen-foundation/echolab_axis/blob/main/docs/img/20210104_191659.jpg) | Parts after cleaning and UV curation. |
+| It may be necessary to use a 6mm tap if the socket does not screw well on the threaded rod. | ![Tap](/echopen-foundation/echolab_axis/blob/main/docs/img/20210104_192833.jpg) |
+| ![Parts](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_104152.jpg) | Ready for assembly. |
 
 ## Mount
+
+|      |     |
+| ---: | --- |
+| ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_111332.jpg) | Insert the bearings into the brackets. |
+| Detail of the motor assembly. | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210330_141629.jpg) |
 
 ## Use
 
