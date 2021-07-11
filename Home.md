@@ -60,4 +60,6 @@ Quantities will be adjusted according to the desired dimensions.
 
 ## Use
 
+<p align="center"><img src="/echopen-foundation/echolab_axis/blob/main/docs/img/loop.gif" alt="Motion" width="50%" /></p>
+
 ## improvements
