@@ -60,6 +60,16 @@ Quantities will be adjusted according to the desired dimensions.
 
 ## Use
 
+To test or use the axis, you can drive the stepper with a simple stepper tester like [DC 5-12V Stepping Motor Drive Control Board](https://www.aliexpress.com/item/32968468817.html?spm=a2g0s.9042311.0.0.27424c4drg9E47) or connect it directly with [echOlab_box](/echopen-foundation/echolab_box/wiki)
 <p align="center"><img src="/echopen-foundation/echolab_axis/blob/main/docs/img/loop.gif" alt="Motion" width="50%" /></p>
 
 ## improvements
+
+Although this version is already working properly, we can see some ways to improve:
+* The threaded rod which is rarely straight generates a disturbing movement of the carriage. The carriage should be guided isostatically on two tubes and the threaded rod should only be responsible for the forward/backward movement.
+* The V-shape of the feet causes instability when the distance between the feet is not exactly the same as the distance between the walls. A flat shape with a lateral limit stop would be preferable.
+* It would be interesting to anticipate the need to connect 2 axes between them: a vertical one on which would be the transducer and a horizontal one on which would be the target.
+
+---
+
+
