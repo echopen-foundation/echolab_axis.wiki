@@ -53,6 +53,10 @@ Quantities will be adjusted according to the desired dimensions.
 | ---: | --- |
 | ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_111332.jpg) | Insert the bearings into the brackets. |
 | Detail of the motor assembly. | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210330_141629.jpg) |
+| ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161853.jpg) | . |
+| . | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161847.jpg) |
+| ![Ball bearing](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161826.jpg) | . |
+| . | ![Printing plate](/echopen-foundation/echolab_axis/blob/main/docs/img/20210105_161929.jpg) |
 
 ## Use
 
