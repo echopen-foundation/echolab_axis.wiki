@@ -28,14 +28,14 @@ Some points to note:
 
 ## Buy
 Toutes les pièces sont faciles à se procurer:
-* Tige filetée de 6mm.
-* 5 écrous de 6mm
-* Tube d'aluminium de 6-4mm
-* 8 vis de 3x10mm et 8 écrous de 3mm
-* 2 vis de 3x25mm et 6 écrous de 3mm
+* 6mm threaded rod
+* 5 nuts of 6mm
+* 6-4mm aluminum tube
+* 8 screws of 3x10mm and 8 nuts of 3mm
+* 2 screws 3x25mm and 6 nuts 3mm
 * 1 Two-phase four-wire 35MM stepper motor 7.5 degree (ex https://www.aliexpress.com/item/4000892066188.html?spm=a2g0s.9042311.0.0.27426c37nSG4M6)
 
-On ajustera les quantités en fonction des dimensions voulues.
+Quantities will be adjusted according to the desired dimensions.
 
 ## Make
 
