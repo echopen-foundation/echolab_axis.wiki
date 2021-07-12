@@ -69,6 +69,7 @@ Although this version is already working properly, we can see some ways to impro
 * The threaded rod which is rarely straight generates a disturbing movement of the carriage. The carriage should be guided isostatically on two tubes and the threaded rod should only be responsible for the forward/backward movement.
 * The V-shape of the feet causes instability when the distance between the feet is not exactly the same as the distance between the walls. A flat shape with a lateral limit stop would be preferable.
 * It would be interesting to anticipate the need to connect 2 axes between them: a vertical one on which would be the transducer and a horizontal one on which would be the target.
+* It would be interesting to integrate one or two electrical end stops.
 
 ---
 
